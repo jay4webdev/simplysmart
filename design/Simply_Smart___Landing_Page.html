@@ -1,0 +1,958 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simply Smart Private Limited — Smart Solutions. Safer Homes. Better Service.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7aa92ed10b2385b3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#00288E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E40AF',
+        'light-on-primary-container': '#A8B8FF',
+        'light-secondary': '#A73A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD651E',
+        'light-on-secondary-container': '#571A00',
+        'light-tertiary': '#003C37',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00554F',
+        'light-on-tertiary-container': '#75CAC1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0D1C2E',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CCDBF3',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E6EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D5E3FC',
+        'light-on-surface': '#0D1C2E',
+        'light-surface-variant': '#E1E1F2',
+        'light-on-surface-variant': '#444653',
+        'light-outline': '#757684',
+        'light-outline-variant': '#C4C5D5',
+        'light-inverse-surface': '#233144',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B8C4FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B8C4FF',
+        'dark-on-primary': '#002584',
+        'dark-primary-container': '#1E40AF',
+        'dark-on-primary-container': '#A8B8FF',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#5A1C00',
+        'dark-secondary-container': '#F66018',
+        'dark-on-secondary-container': '#320C00',
+        'dark-tertiary': '#80D5CB',
+        'dark-on-tertiary': '#003733',
+        'dark-tertiary-container': '#00554F',
+        'dark-on-tertiary-container': '#75CAC1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#051425',
+        'dark-on-background': '#D5E3FC',
+        'dark-surface': '#051425',
+        'dark-surface-dim': '#051425',
+        'dark-surface-bright': '#2C3A4D',
+        'dark-surface-container-lowest': '#010F20',
+        'dark-surface-container-low': '#0D1C2E',
+        'dark-surface-container': '#122032',
+        'dark-surface-container-high': '#1D2B3D',
+        'dark-surface-container-highest': '#283648',
+        'dark-on-surface': '#D5E3FC',
+        'dark-surface-variant': '#444653',
+        'dark-on-surface-variant': '#C4C5D5',
+        'dark-outline': '#8E909F',
+        'dark-outline-variant': '#444653',
+        'dark-inverse-surface': '#D5E3FC',
+        'dark-inverse-on-surface': '#233144',
+        'dark-inverse-primary': '#3755C3',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'metric': ['"Source Code Pro"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'metric-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'metric-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-50 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+        <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">local_fire_department</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-primary leading-none">SIMPLY SMART</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">PRIVATE LIMITED</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">About Us</a>
+        <a href="#branches" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Branches</a>
+        <a href="#services" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Services</a>
+        <a href="#operations" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Operations</a>
+        <a href="#analytics" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Analytics</a>
+        <a href="#why-us" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Why Us</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <!-- COMPONENT: button-primary -->
+        <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg whitespace-nowrap shrink-0 hover:bg-light-secondary-container hover:text-light-on-secondary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span data-design-text-token="label-lg">Partner With Us</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+
+    <!-- Hero Section -->
+    <section class="relative bg-light-inverse-surface text-light-inverse-on-surface overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCewjveIwoadi-enxuSZnGdc3ReQpkJZXY50r3ttb_HDi3NPBaNkUUSgvgBkmufkJ-fZdv49kr6xYZ662NSmTTnBAbcWl59pOzkd9uvSu0m_N-Avl8UXHkGD3ajWKHhlj0EQrGtQLeyqJzXl4bVV2jgNq9S2nxdIOr-EYdV1BLg6mHR_SMk7X7k-6F1HgKnhS00Fq4bOSyQtXe2JV_0yMghU2xovHe618ZWTmaMyaH9-S02__TeuPEI8Q" alt="Clean blue LPG gas burner flame representing household safety and operational reliability" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="77170aabf53579c5===../../images/hero_lpg_flame.jpg">
+      <div class="absolute inset-0 bg-gradient-to-r from-light-on-background/95 via-light-on-background/85 to-light-on-background/40" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-page-margin py-section lg:py-24">
+        <div class="max-w-2xl flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1 rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified_user</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Tamil Nadu &amp; Puducherry LPG Service Partner</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+              Smart Solutions. Safer Homes. Better Service.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-inverse-on-surface max-w-prose text-pretty">
+              Empowering LPG Safety, Customer Service &amp; Operational Excellence for gas agencies across Tamil Nadu and Puducherry.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <!-- COMPONENT: button-primary -->
+            <a href="#services" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg whitespace-nowrap shrink-0 hover:bg-light-secondary-container hover:text-light-on-secondary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Explore Our Services</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#branches" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-light-inverse-on-surface/40 bg-light-inverse-surface/70 text-light-inverse-on-surface font-label text-label-lg whitespace-nowrap shrink-0 hover:bg-light-inverse-surface transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-lg">View Branch Network</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Metrics Strip -->
+    <section aria-label="Operational highlights" class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <div class="flex items-center gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant">
+            <div class="w-12 h-12 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">hub</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="metric-lg" class="font-metric text-metric-lg-mobile md:text-metric-lg text-light-primary tabular-nums">10</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Active Operational Branches</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">9 across Tamil Nadu &amp; 1 in Puducherry</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant">
+            <div class="w-12 h-12 rounded bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">task_alt</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="metric-lg" class="font-metric text-metric-lg-mobile md:text-metric-lg text-light-secondary tabular-nums">~70%</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Assigned List Coverage</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Target-based field operations &amp; follow-ups</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant">
+            <div class="w-12 h-12 rounded bg-light-tertiary text-light-on-tertiary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">shield_with_heart</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="metric-lg" class="font-metric text-metric-lg-mobile md:text-metric-lg text-light-tertiary tabular-nums">5</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Core Agency Solutions</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Inspections, hoses, conversions &amp; eKYC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. About Us -->
+    <section id="about" class="py-section bg-light-surface">
+      <div class="max-w-7xl mx-auto px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm self-start">
+                <span data-design-text-token="label-sm">About Simply Smart</span>
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+                Dedicated Service Management for LPG Agencies
+              </h2>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md max-w-prose">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+                Simply Smart Private Limited is a fast-growing service management company specializing in LPG safety inspections, customer service operations, and LPG-related solutions.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Our primary focus is to support LPG gas agencies in managing mandatory safety inspections, improving customer engagement, expanding service coverage, and maintaining high standards of operational performance across Tamil Nadu and Puducherry.
+              </p>
+            </div>
+
+            <!-- 3 Core Values -->
+            <div class="grid grid-cols-1 gap-gutter-sm pt-gutter-xs">
+              <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-light-secondary text-[24px] shrink-0" aria-hidden="true">health_and_safety</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Safety First</span>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary text-[24px] shrink-0" aria-hidden="true">sentiment_satisfied</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Customer Satisfaction</span>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-light-tertiary text-[24px] shrink-0" aria-hidden="true">workspace_premium</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Operational Excellence</span>
+              </div>
+            </div>
+
+            <p data-design-text-token="title-md" class="font-title text-title-md text-light-primary">
+              Our mission is to make LPG services safer, smarter, and more accessible to every household.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6n9AYYTVcDPWr6ehwLTyhXIRsghSUJRlgqI4S-KukVtfo69xlWdBWxODWTtbT3M271ozv-X74SRapAdsdi45E-U647QObRqm3wqnSY2tIo2fjCflkdHVeolwfaDHth3UGBf6EVrSBCHa8Dnag7cmSBVCS6YmGnnYqM6Y7jtMqIV9FrRqcC1XfgXlmd-70XQJnWqLZ718X1dkzFV1yLlLNw11keZ8s2Iyvn2dENyc--ouWfrE9ANS0KI_VGA" alt="Trained Simply Smart field technician conducting a domestic LPG safety inspection" class="w-full h-96 object-cover" data-stitch-original-src="b8c34a50b4682c53===../../images/safety_inspection.jpg">
+              <div class="p-gutter-lg bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Supervised Field Workforce</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Trained personnel conducting systematic customer visits</span>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-[28px]" aria-hidden="true">verified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Our Presence – Branches & Service Locations -->
+    <section id="branches" class="py-section bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm self-start">
+              <span data-design-text-token="label-sm">Operational Network</span>
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Our Presence Across Tamil Nadu &amp; Puducherry
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Our expanding branch network enables better geographical coverage, faster customer support, and efficient field operations—with ongoing expansion into additional districts.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[24px] h-6 px-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">10</span>
+            </span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Active Service Locations</span>
+          </div>
+        </div>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+          <div role="tablist" aria-label="Operational regions" class="inline-flex flex-wrap gap-gutter-sm p-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant self-start">
+            <button role="tab" id="tab-all-branches" aria-selected="true" aria-controls="panel-all-branches" tabindex="0" class="px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">All Locations (10)</span>
+            </button>
+            <button role="tab" id="tab-tn-branches" aria-selected="false" aria-controls="panel-tn-branches" tabindex="-1" class="px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Tamil Nadu (9)</span>
+            </button>
+            <button role="tab" id="tab-py-branches" aria-selected="false" aria-controls="panel-py-branches" tabindex="-1" class="px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Puducherry (1)</span>
+            </button>
+          </div>
+
+          <!-- Panel: All Locations -->
+          <div role="tabpanel" id="panel-all-branches" aria-labelledby="tab-all-branches" tabindex="0">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+              <div class="lg:col-span-9 p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Tamil Nadu</h3>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">9 Branches</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+                  <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Chennai</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Chengalpattu</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Kanchipuram</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Arakkonam</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Tiruttani</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Vellore</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Madurai</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Theni</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Sivaganga</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-3 p-gutter-lg rounded-md bg-light-primary text-light-on-primary flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between border-b border-light-on-primary/20 pb-gutter-sm">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary">Puducherry</h3>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-primary tabular-nums">1 Branch</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-primary-container">
+                    <span class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Puducherry</span>
+                  </div>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-balance">
+                  Continuously expanding into additional districts across South India.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel: Tamil Nadu Only -->
+          <div role="tabpanel" id="panel-tn-branches" aria-labelledby="tab-tn-branches" tabindex="0" hidden>
+            <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container"></span><span data-design-text-token="title-md" class="font-title text-title-md">Chennai</span></div>
+              <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container"></span><span data-design-text-token="title-md" class="font-title text-title-md">Chengalpattu</span></div>
+              <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container"></span><span data-design-text-token="title-md" class="font-title text-title-md">Kanchipuram</span></div>
+              <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container"></span><span data-design-text-token="title-md" class="font-title text-title-md">Arakkonam</span></div>
+              <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container"></span><span data-design-text-token="title-md" class="font-title text-title-md">Tiruttani</span></div>
+              <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container"></span><span data-design-text-token="title-md" class="font-title text-title-md">Vellore</span></div>
+              <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container"></span><span data-design-text-token="title-md" class="font-title text-title-md">Madurai</span></div>
+              <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container"></span><span data-design-text-token="title-md" class="font-title text-title-md">Theni</span></div>
+              <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container"></span><span data-design-text-token="title-md" class="font-title text-title-md">Sivaganga</span></div>
+            </div>
+          </div>
+
+          <!-- Panel: Puducherry Only -->
+          <div role="tabpanel" id="panel-py-branches" aria-labelledby="tab-py-branches" tabindex="0" hidden>
+            <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container"></span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Puducherry Regional Branch</span>
+              </div>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Full LPG safety inspection &amp; agency support coverage</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Our Services (Interactive Tabs) -->
+    <section id="services" class="py-section bg-light-surface">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <!-- COMPONENT: badge-status -->
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm self-start">
+            <span data-design-text-token="label-sm">Comprehensive LPG Solutions</span>
+          </span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+            Our Services for LPG Agencies
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            End-to-end field services designed to support gas agencies, protect households, and elevate customer engagement.
+          </p>
+        </div>
+
+        <!-- COMPONENT: tabs-with-icon -->
+        <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="flex flex-col gap-gutter-lg">
+          <div role="tablist" aria-label="LPG agency services" class="flex flex-wrap gap-gutter-sm p-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant">
+            <button role="tab" id="tab-svc-a" aria-selected="true" aria-controls="panel-svc-a" tabindex="0" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified_user</span>
+              <span data-design-text-token="label-lg">Mandatory Safety Inspection</span>
+            </button>
+            <button role="tab" id="tab-svc-b" aria-selected="false" aria-controls="panel-svc-b" tabindex="-1" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">plumbing</span>
+              <span data-design-text-token="label-lg">Hose &amp; Tube Sales</span>
+            </button>
+            <button role="tab" id="tab-svc-c" aria-selected="false" aria-controls="panel-svc-c" tabindex="-1" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">campaign</span>
+              <span data-design-text-token="label-lg">Customer Awareness</span>
+            </button>
+            <button role="tab" id="tab-svc-d" aria-selected="false" aria-controls="panel-svc-d" tabindex="-1" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">propane_tank</span>
+              <span data-design-text-token="label-lg">Double Cylinder Conversion</span>
+            </button>
+            <button role="tab" id="tab-svc-e" aria-selected="false" aria-controls="panel-svc-e" tabindex="-1" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">badge</span>
+              <span data-design-text-token="label-lg">eKYC &amp; Data Updates</span>
+            </button>
+          </div>
+
+          <!-- Service A -->
+          <div role="tabpanel" id="panel-svc-a" aria-labelledby="tab-svc-a" tabindex="0" class="p-gutter-xl rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+              <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">LPG Mandatory Safety Inspection</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  We conduct systematic LPG safety inspections at customer premises under management supervision to ensure safe domestic LPG usage.
+                </p>
+              </div>
+              <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">LPG Gas Stove Inspection</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">LPG Rubber Hose Inspection</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">LPG Regulator Inspection</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Checking LPG Connection Safety</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Identifying Safety-Related Issues</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Customer Safety Awareness</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low sm:col-span-2"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Inspection Documentation and Reporting</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service B -->
+          <div role="tabpanel" id="panel-svc-b" aria-labelledby="tab-svc-b" tabindex="0" hidden class="p-gutter-xl rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+              <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">LPG Hose / Tube Sales</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  We facilitate the sale and timely replacement of certified LPG safety hoses to eliminate leak hazards in household kitchens.
+                </p>
+              </div>
+              <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-secondary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Supplying quality LPG hoses</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-secondary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Identifying damaged or outdated hoses</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-secondary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Encouraging timely replacement</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-secondary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Promoting safe LPG usage among customers</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service C -->
+          <div role="tabpanel" id="panel-svc-c" aria-labelledby="tab-svc-c" tabindex="0" hidden class="p-gutter-xl rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+              <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Customer Marketing &amp; Awareness</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  We strengthen LPG agency outreach through structured doorstep engagement and safety education campaigns.
+                </p>
+              </div>
+              <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Customer Awareness Campaigns</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Direct Customer Interaction</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">LPG Safety Awareness</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Service Promotion</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Customer Relationship Development</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Increasing Customer Engagement</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service D -->
+          <div role="tabpanel" id="panel-svc-d" aria-labelledby="tab-svc-d" tabindex="0" hidden class="p-gutter-xl rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+              <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Single to Double Cylinder Conversion</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  We assist LPG agencies in educating eligible households and facilitating smooth upgrades to double-cylinder connections.
+                </p>
+              </div>
+              <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-tertiary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Identifying potential customers</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-tertiary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Creating customer awareness</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-tertiary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Explaining double-cylinder benefits</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-tertiary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Generating customer interest</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low sm:col-span-2"><span class="material-symbols-outlined text-light-tertiary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Supporting conversion through the respective LPG agency</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service E -->
+          <div role="tabpanel" id="panel-svc-e" aria-labelledby="tab-svc-e" tabindex="0" hidden class="p-gutter-xl rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+              <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">eKYC &amp; Customer Data Updates</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  We support LPG agencies with accurate consumer data verification, PMUY support, and pending eKYC follow-ups.
+                </p>
+              </div>
+              <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Customer eKYC Awareness</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Pending eKYC Follow-ups</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">PMUY Customer Support</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Customer Information Updates</span></div>
+                <div class="flex items-center gap-gutter-sm p-3 rounded bg-light-surface-container-low sm:col-span-2"><span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">check_circle</span><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Consumer Data Verification Support</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 & 5. Operational Strength & Performance Coverage -->
+    <section id="operations" class="py-section bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwevnJ_QUu_3d9MpWNxAYVfR-d2QxzuCqxTbsWqilM-w8gDe_W_aGdcCmXpvKLNpfi8wOHmqRF7ivLkP2e56eT1l0nSu_FxeLP2p1yqLwDM6AMUZExTW5Kmg9zzK9_Bi5_Z5vxaRIZX3LLUaZUfcIVONcnAxBvzAD8szQUiIgl1rHIZ4MJKLoS3H4_6aN9ZsqfXldOWnNWQzRQaJyBATzrJ4pTaTzs54w0LCkBcyNzj_ZUTX6HeaPrTmvfpB7lCA" alt="Operations manager reviewing Simply Smart field team coverage and inspection reports" class="w-full h-80 object-cover" data-stitch-original-src="c976ff83da3771a9===../../images/operations_analytics.jpg">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Assigned List Coverage</span>
+                  <!-- COMPONENT: badge-success -->
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-sm tabular-nums shrink-0">
+                    <span data-design-text-token="label-sm">~70% Target</span>
+                  </span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Target-based field operations, regular customer follow-ups, and consistent service quality across all branches.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Operational Strength &amp; Coverage</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+                Structured Supervision &amp; Measurable Field Discipline
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Our operational management team continuously monitors field activities through structured reporting systems to maintain transparency, improve employee efficiency, and deliver ~70% coverage of assigned customer lists.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">monitoring</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Daily Employee Performance Monitoring</span>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">pin_drop</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Customer Visit Tracking</span>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">fact_check</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Inspection Completion Monitoring</span>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">event_available</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Attendance Management</span>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">payments</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Daily Collection Tracking</span>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">trending_up</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Employee Productivity Analysis</span>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">summarize</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Branch-Wise Performance Reports</span>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">leaderboard</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Monthly Performance Rankings</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Technology & Performance Analytics -->
+    <section id="analytics" class="py-section bg-light-surface">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Digital Reporting Systems</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+            Technology &amp; Performance Analytics
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Nine core performance indicators tracked daily to help management make informed decisions and achieve agency targets.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-light-secondary text-[24px] shrink-0" aria-hidden="true">speed</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Employee Productivity</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Daily output benchmarked per field executive.</p>
+            </div>
+          </div>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-light-primary text-[24px] shrink-0" aria-hidden="true">call</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Daily Customer Calls</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Structured pre-visit outreach and follow-up logs.</p>
+            </div>
+          </div>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-light-tertiary text-[24px] shrink-0" aria-hidden="true">percent</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Inspection Completion %</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Progress against assigned consumer lists.</p>
+            </div>
+          </div>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-light-tertiary text-[24px] shrink-0" aria-hidden="true">verified</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Successful Inspection Rate</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Verified household audits completed on schedule.</p>
+            </div>
+          </div>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-light-secondary text-[24px] shrink-0" aria-hidden="true">account_balance_wallet</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Total Collection Performance</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Transparent daily reconciliation and tracking.</p>
+            </div>
+          </div>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-light-primary text-[24px] shrink-0" aria-hidden="true">calendar_month</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Attendance Consistency</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Reliable daily field deployment across branches.</p>
+            </div>
+          </div>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-light-primary text-[24px] shrink-0" aria-hidden="true">assignment_turned_in</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Daily Reporting Status</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">End-of-day digital submission compliance.</p>
+            </div>
+          </div>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-light-secondary text-[24px] shrink-0" aria-hidden="true">military_tech</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Employee Performance Rankings</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Merit-based monthly recognition and coaching.</p>
+            </div>
+          </div>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-light-tertiary text-[24px] shrink-0" aria-hidden="true">apartment</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Branch-Wise Operational Performance</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">District-level visibility across all 10 locations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Why Choose Simply Smart? -->
+    <section id="why-us" class="py-section bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Our Advantage</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+            Why Choose Simply Smart?
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant h-full">
+            <header class="flex flex-col items-start gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-light-surface-container-low text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified_user</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">Reliable Service Delivery</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">We focus on providing consistent and dependable operational support to LPG agencies.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant h-full">
+            <header class="flex flex-col items-start gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-light-surface-container-low text-light-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">groups</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">Dedicated Workforce</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Our field teams work with commitment and responsibility to deliver effective customer services.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant h-full">
+            <header class="flex flex-col items-start gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-light-surface-container-low text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">supervisor_account</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">Strong Management Supervision</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Our management team continuously monitors field activities and employee performance.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant h-full">
+            <header class="flex flex-col items-start gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-light-surface-container-low text-light-tertiary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">share_location</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">Expanding Service Network</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Our presence across multiple districts enables us to support a wider customer base.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant h-full">
+            <header class="flex flex-col items-start gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-light-surface-container-low text-light-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">analytics</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">Performance-Driven Approach</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">We emphasize measurable targets, employee productivity, and continuous improvement.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant h-full">
+            <header class="flex flex-col items-start gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-light-surface-container-low text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">handshake</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">Customer-Centric Operations</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Customer satisfaction, safety awareness, and service quality remain our priorities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8, 9, 10. Vision, Mission & Future Growth -->
+    <section class="py-section bg-light-primary text-light-on-primary">
+      <div class="max-w-7xl mx-auto px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-xl items-stretch">
+          <div class="p-gutter-xl rounded-md bg-light-primary-container flex flex-col gap-gutter-md">
+            <span class="material-symbols-outlined text-light-secondary-container text-[28px]" aria-hidden="true">visibility</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Our Vision</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-pretty">
+              To become one of the leading LPG service management and safety inspection companies in South India by building a strong operational network, developing skilled manpower, and delivering technology-driven customer services.
+            </p>
+          </div>
+
+          <div class="p-gutter-xl rounded-md bg-light-primary-container flex flex-col gap-gutter-md">
+            <span class="material-symbols-outlined text-light-secondary-container text-[28px]" aria-hidden="true">flag</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Our Mission</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-pretty">
+              Our mission is to provide reliable LPG safety inspection services, strengthen customer engagement, support LPG agencies through efficient manpower management, and continuously improve service quality through innovation and performance excellence.
+            </p>
+          </div>
+
+          <div class="p-gutter-xl rounded-md bg-light-primary-container flex flex-col gap-gutter-md">
+            <span class="material-symbols-outlined text-light-secondary-container text-[28px]" aria-hidden="true">trending_up</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Our Future Growth</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-pretty">
+              We aim to expand our geographical presence, strengthen our workforce, establish new operational branches, and develop long-term partnerships with LPG agencies across South India.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner / Contact CTA -->
+    <section id="contact" class="py-section bg-light-surface">
+      <div class="max-w-7xl mx-auto px-page-margin">
+        <div class="p-gutter-xl rounded-lg bg-light-surface-container-low border border-light-outline-variant grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Partner With Simply Smart for Your LPG Agency Operations
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Building Safer Homes and Smarter Service Operations across Tamil Nadu and Puducherry.
+            </p>
+          </div>
+          <div class="lg:col-span-5 flex flex-wrap lg:justify-end gap-gutter-md">
+            <!-- COMPONENT: button-primary -->
+            <a href="mailto:info@simplysmart.in" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg whitespace-nowrap shrink-0 hover:bg-light-secondary-container hover:text-light-on-secondary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+              <span data-design-text-token="label-lg">Connect With Our Team</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-gutter-xl border-t border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary">SIMPLY SMART PRIVATE LIMITED</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-inverse-primary">Smart Management | Safe Connections | Strong Performance</span>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface">
+        Building Safer Homes and Smarter Service Operations.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Accessible tab switching for both Branches and Services tablists
+    document.querySelectorAll('[role="tablist"]').forEach((tablist) => {
+      const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+      const container = tablist.parentElement;
+
+      function activateTab(targetTab) {
+        tabs.forEach((tab) => {
+          const isSelected = tab === targetTab;
+          tab.setAttribute('aria-selected', String(isSelected));
+          tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+          if (isSelected) {
+            tab.classList.add('bg-light-primary', 'text-light-on-primary');
+            tab.classList.remove('text-light-on-surface-variant', 'hover:text-light-on-surface', 'hover:bg-light-surface-container');
+          } else {
+            tab.classList.remove('bg-light-primary', 'text-light-on-primary');
+            tab.classList.add('text-light-on-surface-variant', 'hover:text-light-on-surface', 'hover:bg-light-surface-container');
+          }
+          const panelId = tab.getAttribute('aria-controls');
+          const panel = container.querySelector('#' + panelId);
+          if (panel) {
+            if (isSelected) {
+              panel.removeAttribute('hidden');
+            } else {
+              panel.setAttribute('hidden', '');
+            }
+          }
+        });
+      }
+
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => activateTab(tab));
+        tab.addEventListener('keydown', (e) => {
+          let nextIndex = null;
+          if (e.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+          else if (e.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+          else if (e.key === 'Home') nextIndex = 0;
+          else if (e.key === 'End') nextIndex = tabs.length - 1;
+          if (nextIndex !== null) {
+            e.preventDefault();
+            tabs[nextIndex].focus();
+            activateTab(tabs[nextIndex]);
+          }
+        });
+      });
+    });
+  </script>
+
+
+</body></html>
